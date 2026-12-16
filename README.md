@@ -6,7 +6,7 @@ An interactive guide for peer trainers and counsellors who run out-of-school sex
 
 **Read it online:** https://ecom-ngo.github.io/cseguide/
 
-Published by ECOM (Eurasian Coalition for Health, Rights, Gender and Sexual Diversity) in partnership with the UNFPA Regional Office for Eastern Europe and Central Asia, 2026. It updates the first guide, released in 2024.
+Published by ECOM - Eurasian Coalition for Health, Rights, Gender and Sexual Diversity in partnership with the UNFPA Regional Office for Eastern Europe and Central Asia, 2026. It updates the first guide, released in 2024.
 
 ## Who it is for
 
