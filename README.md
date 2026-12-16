@@ -71,17 +71,6 @@ This publication was prepared within the partnership between ECOM and the UNFPA 
 
 The guide does not replace advice from a doctor or a lawyer. Laws in the region change quickly; check the current situation in your country before you plan a session.
 
-## For maintainers
-
-The whole site is one file, `index.html`, served by GitHub Pages from the `main` branch.
-
-To update it:
-
-1. Open the repository and choose **Add file → Upload files**.
-2. Upload the new `index.html`. The name must stay the same so that it replaces the old file.
-3. Choose **Commit changes** and wait a minute or two for the site to rebuild.
-4. Refresh the page with Ctrl+Shift+R (Cmd+Shift+R on Mac).
-
 ## Rights
 
 All rights reserved. Distributed free of charge.
