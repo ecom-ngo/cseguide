@@ -59,7 +59,7 @@ In Russian:
 ## Authors
 
 - **Galina Chirkina**, international expert on sexual and reproductive health and rights (SRHR) and comprehensive sexuality education (CSE).
-- **Uluk Batyr**, international expert on SRHR and CSE, SRHR coordinator at ECOM.
+- **Uluk Batyr**, international expert on SRHR and CSE, SRHR and Youth Advisor at ECOM.
 
 ## About the project
 
