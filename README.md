@@ -4,9 +4,9 @@
 
 An interactive guide for peer trainers and counsellors who run out-of-school sexuality education with LGBT+ youth in Eastern Europe and Central Asia.
 
-**Read it online:** [https://ecom-ngo.github.io/cseguide/](https://ecom-ngo.github.io/cseguide/)
+**Read it online:** https://ecom-ngo.github.io/cseguide/
 
-Published by ECOM - Eurasian Coalition for Health, Rights, Gender and Sexual Diversity in partnership with the UNFPA Regional Office for Eastern Europe and Central Asia, 2026. It updates the first guide, released in 2024.
+Published by ECOM (Eurasian Coalition for Health, Rights, Gender and Sexual Diversity) in partnership with the UNFPA Regional Office for Eastern Europe and Central Asia, 2026. It updates the first guide, released in 2025.
 
 ## Who it is for
 
@@ -59,17 +59,28 @@ In Russian:
 ## Authors
 
 - **Galina Chirkina**, international expert on sexual and reproductive health and rights (SRHR) and comprehensive sexuality education (CSE).
-- **Uluk Batyr**, international expert on SRHR and CSE, SRHR and Youth Advisor at ECOM.
+- **Uluk Batyr**, international expert on SRHR and CSE, SRHR coordinator at ECOM.
 
 ## About the project
 
-The guide is part of ECOM's work with LGBT+ youth and its long-standing partnership with UNFPA. ECOM has run the QUEERathon youth intensive since 2022. In 2024, with support from UNAIDS and UNFPA, it studied the needs of LGBT+ youth in 14 countries and published the first guide. The first online CSE Academy for LGBT+ youth took place in November 2025 and the second in November 2026, each followed by small grants for participants' own initiatives. The guide brings together what the Academy teaches.
+The guide is part of ECOM's work with LGBT+ youth and its long-standing partnership with UNFPA. ECOM has run the QUEERathon youth intensive since 2022. In 2024, with support from UNAIDS and UNFPA, it studied the needs of LGBT+ youth in 14 countries, and in 2025 it published the first guide. The first online CSE Academy for LGBT+ youth took place in November 2025 and the second in November 2026, each followed by small grants for participants' own initiatives. The guide brings together what the Academy teaches.
 
 ## Disclaimer
 
 This publication was prepared within the partnership between ECOM and the UNFPA Regional Office for Eastern Europe and Central Asia (UNFPA EECARO). The questions and views expressed in this guide do not imply or otherwise express or assume endorsement, relationship with, or support of UNFPA EECARO. UNFPA EECARO makes no representation, promise, or warranty as to the completeness and accuracy of the content and expressly disclaims any liability for errors and omissions.
 
 The guide does not replace advice from a doctor or a lawyer. Laws in the region change quickly; check the current situation in your country before you plan a session.
+
+## For maintainers
+
+The whole site is one file, `index.html`, served by GitHub Pages from the `main` branch.
+
+To update it:
+
+1. Open the repository and choose **Add file → Upload files**.
+2. Upload the new `index.html`. The name must stay the same so that it replaces the old file.
+3. Choose **Commit changes** and wait a minute or two for the site to rebuild.
+4. Refresh the page with Ctrl+Shift+R (Cmd+Shift+R on Mac).
 
 ## Rights
 
