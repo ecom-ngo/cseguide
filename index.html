@@ -276,6 +276,20 @@ a.pill:hover{background:var(--purple);color:#fff}
 .kcard li::marker{color:var(--purple)}
 .kcard .pill{align-self:flex-start;margin:0}
 @media print{.kcard{break-inside:avoid}}
+.lang{position:relative;flex:none}
+.lang__btn{list-style:none;display:flex;align-items:center;gap:6px;height:40px;padding:0 12px;border:2px solid rgba(255,255,255,.45);border-radius:999px;color:#fff;cursor:pointer;font:700 13px/1 var(--display)}
+.lang__btn::-webkit-details-marker{display:none}
+.lang__btn:hover,.lang[open] .lang__btn{border-color:#fff}
+.lang__btn svg{width:20px;height:20px}
+.lang__pop{position:absolute;right:0;top:calc(100% + 8px);min-width:220px;background:#fff;color:var(--navy);border-radius:16px;box-shadow:0 10px 30px rgba(29,35,59,.25);padding:12px;z-index:40}
+.lang__h{margin:2px 8px 8px;font:700 12px/1 var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.lang__pop ul{list-style:none;margin:0;padding:0}
+.lang__i{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 10px;border-radius:10px;color:var(--navy);text-decoration:none;font-size:15.5px}
+a.lang__i:hover{background:var(--tint)}
+.lang__i.is-on{background:var(--purple);color:#fff;font-weight:600}
+.lang__i--soon{color:var(--muted)}
+.lang__i small{font-size:12px;color:var(--muted)}
+@media (max-width:640px){.lang__btn{padding:0 9px}.lang__cur{display:none}}
 </style>
 </head>
 <body>
@@ -284,6 +298,7 @@ a.pill:hover{background:var(--purple);color:#fff}
   <button type="button" class="top__menu" aria-controls="side" aria-expanded="false" data-menu><span aria-hidden="true"></span>Разделы</button>
   <a class="top__brand" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#ffcc01"/><path d="M22 2h16v16a16 16 0 0 1-16-16z" fill="#008dd2"/><path d="M2 38a16 16 0 0 1 16-16v16z" fill="#f19298"/><rect x="22" y="22" width="16" height="16" fill="#f28818"/></svg><span>Памятка 2.0</span></a>
   <div class="top__search" role="search"><label class="vh" for="q">Поиск по памятке</label><input id="q" type="search" placeholder="Поиск по памятке" autocomplete="off"><div class="results" id="results" hidden></div></div>
+  <details class="lang"><summary class="lang__btn" aria-label="Язык памятки"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5M12 2.5C9.4 5.3 8.1 8.5 8.1 12s1.3 6.7 3.9 9.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="lang__cur">RU</span></summary><div class="lang__pop"><p class="lang__h">Язык памятки</p><ul><li><span class="lang__i is-on" lang="ru" aria-current="true">Русский</span></li><li><span class="lang__i lang__i--soon" lang="en">English<small>скоро</small></span></li><li><span class="lang__i lang__i--soon" lang="hy">Հայերեն<small>скоро</small></span></li><li><span class="lang__i lang__i--soon" lang="ka">ქართული<small>скоро</small></span></li><li><span class="lang__i lang__i--soon" lang="kk">Қазақша<small>скоро</small></span></li><li><span class="lang__i lang__i--soon" lang="ky">Кыргызча<small>скоро</small></span></li><li><span class="lang__i lang__i--soon" lang="uk">Українська<small>скоро</small></span></li></ul></div></details>
   <a class="top__urgent" href="#short"><span class="top__u1">Короткая версия</span><span class="top__u2">Коротко</span></a>
 </header>
 <div class="shell">
@@ -446,6 +461,10 @@ a.pill:hover{background:var(--purple);color:#fff}
       none.hidden=n>0;
     });
   });
+
+  (function(){var l=document.querySelector('.lang');if(!l){return}
+    document.addEventListener('click',function(e){if(l.open&&!l.contains(e.target)){l.open=false}});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.open){l.open=false;l.querySelector('summary').focus()}});})();
 })();
 </script>
 </body>
