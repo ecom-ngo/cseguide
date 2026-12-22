@@ -6,7 +6,7 @@ An interactive guide for peer trainers and counsellors who run out-of-school sex
 
 **Read it online:** https://ecom-ngo.github.io/cseguide/ (Russian). Other languages are listed below.
 
-Published by ECOM - Eurasian Coalition for Health, Rights, Gender and Sexual Diversity in partnership with the UNFPA Regional Office for Eastern Europe and Central Asia, 2026. It updates the first guide, released in 2025.
+Published by ECOM (Eurasian Coalition for Health, Rights, Gender and Sexual Diversity) in partnership with the UNFPA Regional Office for Eastern Europe and Central Asia, 2026. It updates the first guide, released in 2025.
 
 ## Who it is for
 
@@ -45,12 +45,12 @@ The site has search, a glossary filter, a pre- and post-session quiz, and a prep
 | Language | Page |
 |---|---|
 | Russian (original) | https://ecom-ngo.github.io/cseguide/ |
-| English | https://ecom-ngo.github.io/cseguide/en.html |
-| Armenian | https://ecom-ngo.github.io/cseguide/hy.html |
-| Georgian | https://ecom-ngo.github.io/cseguide/ka.html |
-| Kazakh | https://ecom-ngo.github.io/cseguide/kk.html |
-| Kyrgyz | https://ecom-ngo.github.io/cseguide/ky.html |
-| Ukrainian | https://ecom-ngo.github.io/cseguide/uk.html |
+| English | https://ecom-ngo.github.io/cseguide/eng.html |
+| Armenian | https://ecom-ngo.github.io/cseguide/arm.html |
+| Georgian | https://ecom-ngo.github.io/cseguide/geo.html |
+| Kazakh | https://ecom-ngo.github.io/cseguide/kz.html |
+| Kyrgyz | https://ecom-ngo.github.io/cseguide/kg.html |
+| Ukrainian | https://ecom-ngo.github.io/cseguide/ukr.html |
 
 The translations are drafts. Native-speaker reviewers are checking them until the end of December 2026, and the pages will be updated after their review. The Russian text is the original and takes precedence.
 
