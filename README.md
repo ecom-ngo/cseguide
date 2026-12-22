@@ -4,7 +4,7 @@
 
 An interactive guide for peer trainers and counsellors who run out-of-school sexuality education with LGBT+ youth in Eastern Europe and Central Asia.
 
-**Read it online:** https://ecom-ngo.github.io/cseguide/
+**Read it online:** https://ecom-ngo.github.io/cseguide/ (Russian). Other languages are listed below.
 
 Published by ECOM (Eurasian Coalition for Health, Rights, Gender and Sexual Diversity) in partnership with the UNFPA Regional Office for Eastern Europe and Central Asia, 2026. It updates the first guide, released in 2025.
 
@@ -42,7 +42,19 @@ The site has search, a glossary filter, a pre- and post-session quiz, and a prep
 
 ## Languages
 
-The guide is currently in Russian. Translations into English, Kyrgyz, Kazakh, Armenian, Ukrainian and Georgian are planned.
+| Language | Page |
+|---|---|
+| Russian (original) | https://ecom-ngo.github.io/cseguide/ |
+| English | https://ecom-ngo.github.io/cseguide/en.html |
+| Armenian | https://ecom-ngo.github.io/cseguide/hy.html |
+| Georgian | https://ecom-ngo.github.io/cseguide/ka.html |
+| Kazakh | https://ecom-ngo.github.io/cseguide/kk.html |
+| Kyrgyz | https://ecom-ngo.github.io/cseguide/ky.html |
+| Ukrainian | https://ecom-ngo.github.io/cseguide/uk.html |
+
+The translations are drafts. Native-speaker reviewers are checking them until the end of December 2026, and the pages will be updated after their review. The Russian text is the original and takes precedence.
+
+The resources linked in the guide are available only in Russian and English. If you know good resources in another language of the region, send them through the feedback form below.
 
 ## Found a mistake?
 
